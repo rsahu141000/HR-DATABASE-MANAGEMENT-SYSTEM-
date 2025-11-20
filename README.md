@@ -1,0 +1,2 @@
+# HR-DATABASE-MANAGEMENT-SYSTEM-
+ Used SQL/ MS-SQL SERVER  to fetch the data.
